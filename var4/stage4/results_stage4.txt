@@ -1,0 +1,135 @@
+== 20261212-153513-57993/bench_12000x12000_r1.out
+CASE mode=serial
+M=12000 N=12000 procs=1 threads=1 iters=20 time=105.976298 s  |w|_C=1.00000003 |w|_E=1.30434084 converged=0
+PROFILE init=1.407108624 coeff=8.128848618 workspace=1.286547761 precond=22.335370358 dot_z=8.479294412 direction=4.718695641 operator=42.361436225 dot_ap=8.489561329 update=9.824086035 dot_p=8.419677921 result=1.050409403 output=0.000000000 cleanup=0.064028541 solve=105.976297695 total=116.626708852
+WALL seconds=116.658
+CASE mode=omp
+M=12000 N=12000 procs=1 threads=20 iters=20 time=84.037169 s  |w|_C=1.00000003 |w|_E=1.30434084 converged=0
+PROFILE init=1.409969227 coeff=6.094681812 workspace=1.274672469 precond=20.632671351 dot_z=2.577391483 direction=3.733282343 operator=41.610843845 dot_ap=2.616680251 update=9.016980588 dot_p=2.515312012 result=0.755152317 output=0.000000000 cleanup=0.060606750 solve=84.037168611 total=92.357588641
+WALL seconds=92.640
+CASE mode=mpi
+M=12000 N=12000 procs=20 threads=1 iters=20 time=14.450880 s  |w|_C=1.00000003 |w|_E=1.30434084 grid=5x4 cpus=4 converged=0
+PROFILE init=0.287508568 coeff=0.672714720 workspace=0.084680183 residual_dot=3.137059603 direction=0.732452547 operator=6.570066663 update=3.827140871 halo_mpi=0.041175548 reduce_mpi=8.310845325 result=0.250639636 cleanup=0.041659633 solve=14.450880250 total=15.534172203 mpi_finalize_root=0.082674647
+WALL seconds=15.929
+CASE mode=hybrid
+M=12000 N=12000 procs=20 threads=8 iters=20 time=5.915406 s  |w|_C=1.00000003 |w|_E=1.30434084 grid=5x4 cpus=4 converged=0
+PROFILE init=0.420824325 coeff=0.475177284 workspace=0.091401340 residual_dot=1.270880617 direction=0.742309358 operator=2.182475667 update=1.524303691 halo_mpi=0.047008028 reduce_mpi=0.521475207 result=0.051597171 cleanup=0.042079421 solve=5.915405691 total=6.894320706 mpi_finalize_root=0.087022152
+WALL seconds=7.300
+CASE mode=cuda
+M=12000 N=12000 procs=1 threads=1 iters=20 time=0.862787 s  |w|_C=1.00000003 |w|_E=1.30434084 grid=1x1 converged=0 gpu="Tesla P100-SXM2-16GB"
+PROFILE init=0.188652618 coeff=7.275706891 h2d=0.467000956 d2h=0.333438383 halo_mpi=0.000000000 reduce_mpi=0.000091737 result=1.462648142 output=0.000000000 cleanup=0.029627185 solve=0.862787316 total=10.785584182 residual_dot=0.081340289 direction=0.201353346 operator=0.245583297 sum_z=0.000270112 sum_ap=0.000276896 update=0.331940830 pack=0.000000000 unpack=0.000000000 mpi_finalize_root=0.007772380 gpu_arrays_mib=6592.90
+WALL seconds=11.127
+CASE mode=cuda
+M=12000 N=12000 procs=2 threads=1 iters=20 time=0.451811 s  |w|_C=1.00000003 |w|_E=1.30434084 grid=1x2 converged=0 gpu="Tesla P100-SXM2-16GB"
+PROFILE init=0.204528611 coeff=4.748635896 h2d=0.210116342 d2h=0.173200697 halo_mpi=0.008611737 reduce_mpi=0.022166796 result=0.732101727 output=0.000000000 cleanup=0.028963128 solve=0.451810870 total=6.601058688 residual_dot=0.041447168 direction=0.105807935 operator=0.124892320 sum_z=0.000277184 sum_ap=0.000282560 update=0.173679330 pack=0.000211360 unpack=0.000281824 mpi_finalize_root=0.008521566 gpu_arrays_mib=3297.27
+WALL seconds=6.946
+== 20261212-153513-57993/bench_12000x12000_r2.out
+CASE mode=serial
+M=12000 N=12000 procs=1 threads=1 iters=20 time=110.882643 s  |w|_C=1.00000003 |w|_E=1.30434084 converged=0
+PROFILE init=1.405770924 coeff=7.878204295 workspace=1.295884607 precond=23.846917024 dot_z=8.682231326 direction=5.205710178 operator=43.474462051 dot_ap=8.665039992 update=11.191254288 dot_p=8.458414953 result=1.051936714 output=0.000000000 cleanup=0.064370276 solve=110.882642649 total=121.282967268
+WALL seconds=121.285
+CASE mode=omp
+M=12000 N=12000 procs=1 threads=20 iters=20 time=84.134697 s  |w|_C=1.00000003 |w|_E=1.30434084 converged=0
+PROFILE init=1.405366588 coeff=6.118214654 workspace=1.281679256 precond=20.639361283 dot_z=2.587596668 direction=3.747056972 operator=41.612199549 dot_ap=2.602743737 update=9.079648267 dot_p=2.525282349 result=0.769024119 output=0.000000000 cleanup=0.060253516 solve=84.134696515 total=92.487565644
+WALL seconds=92.768
+CASE mode=mpi
+M=12000 N=12000 procs=20 threads=1 iters=20 time=14.443443 s  |w|_C=1.00000003 |w|_E=1.30434084 grid=5x4 cpus=4 converged=0
+PROFILE init=0.284960214 coeff=0.672554873 workspace=0.084909175 residual_dot=3.136468718 direction=0.726601839 operator=6.567438636 update=3.827045739 halo_mpi=0.029980378 reduce_mpi=8.311644131 result=0.242216665 cleanup=0.040849069 solve=14.443442926 total=15.521445574 mpi_finalize_root=0.087793170
+WALL seconds=15.897
+CASE mode=hybrid
+M=12000 N=12000 procs=20 threads=8 iters=20 time=5.795362 s  |w|_C=1.00000003 |w|_E=1.30434084 grid=5x4 cpus=4 converged=0
+PROFILE init=0.353149593 coeff=0.469834741 workspace=0.084924214 residual_dot=1.229903976 direction=0.716097964 operator=2.158614779 update=1.520284688 halo_mpi=0.033704026 reduce_mpi=0.403323175 result=0.051762331 cleanup=0.041620949 solve=5.795361869 total=6.704511911 mpi_finalize_root=0.085742505
+WALL seconds=7.079
+CASE mode=cuda
+M=12000 N=12000 procs=1 threads=1 iters=20 time=0.862865 s  |w|_C=1.00000003 |w|_E=1.30434084 grid=1x1 converged=0 gpu="Tesla P100-SXM2-16GB"
+PROFILE init=0.168517267 coeff=7.392951075 h2d=0.448753318 d2h=0.335207181 halo_mpi=0.000000000 reduce_mpi=0.000091963 result=1.464370601 output=0.000000000 cleanup=0.029999156 solve=0.862865038 total=10.869183540 residual_dot=0.081362049 direction=0.201066784 operator=0.245949790 sum_z=0.000272960 sum_ap=0.000277376 update=0.331941023 pack=0.000000000 unpack=0.000000000 mpi_finalize_root=0.007806588 gpu_arrays_mib=6592.90
+WALL seconds=11.191
+CASE mode=cuda
+M=12000 N=12000 procs=2 threads=1 iters=20 time=0.452268 s  |w|_C=1.00000003 |w|_E=1.30434084 grid=1x2 converged=0 gpu="Tesla P100-SXM2-16GB"
+PROFILE init=0.203434210 coeff=4.749576589 h2d=0.210013758 d2h=0.170971453 halo_mpi=0.008620705 reduce_mpi=0.022321815 result=0.730053918 output=0.000000000 cleanup=0.029143075 solve=0.452267596 total=6.600162620 residual_dot=0.041392191 direction=0.105871809 operator=0.125169985 sum_z=0.000277408 sum_ap=0.000283744 update=0.173835649 pack=0.000210784 unpack=0.000284608 mpi_finalize_root=0.009331878 gpu_arrays_mib=3297.27
+WALL seconds=6.948
+== 20261212-153513-57993/bench_12000x12000_r3.out
+CASE mode=serial
+M=12000 N=12000 procs=1 threads=1 iters=20 time=105.576482 s  |w|_C=1.00000003 |w|_E=1.30434084 converged=0
+PROFILE init=1.409081636 coeff=7.773798453 workspace=1.288992843 precond=22.173413232 dot_z=8.484753145 direction=4.688128218 operator=42.207017550 dot_ap=8.497537075 update=9.768000774 dot_p=8.425246259 result=1.052666256 output=0.000000000 cleanup=0.045087660 solve=105.576481672 total=115.857127830
+WALL seconds=115.859
+CASE mode=omp
+M=12000 N=12000 procs=1 threads=20 iters=20 time=108.004819 s  |w|_C=1.00000003 |w|_E=1.30434084 converged=0
+PROFILE init=1.409920909 coeff=7.707503596 workspace=1.266137179 precond=22.472918045 dot_z=8.500614850 direction=4.964542249 operator=42.766356677 dot_ap=8.570923768 update=10.956735691 dot_p=8.443130640 result=1.083129499 output=0.000000000 cleanup=0.044876197 solve=108.004818611 total=118.250256384
+WALL seconds=118.533
+CASE mode=mpi
+== 20261212-153513-57993/bench_18000x18000_r1.out
+CASE mode=serial
+M=18000 N=18000 procs=1 threads=1 iters=20 time=361.587348 s  |w|_C=1.00000001 |w|_E=1.30274533 converged=0
+PROFILE init=3.169697067 coeff=18.457256289 workspace=2.881446498 precond=50.529846985 dot_z=19.195658725 direction=10.690930843 operator=95.742346998 dot_ap=19.168354819 update=144.293577867 dot_p=18.946407534 result=2.372967543 output=0.000000000 cleanup=0.141090170 solve=361.587347841 total=385.728377299
+WALL seconds=385.731
+CASE mode=omp
+M=18000 N=18000 procs=1 threads=20 iters=20 time=208.579890 s  |w|_C=1.00000001 |w|_E=1.30274533 converged=0
+PROFILE init=3.169596206 coeff=13.714657623 workspace=2.869655924 precond=46.315073552 dot_z=5.761962214 direction=8.331384540 operator=93.618633082 dot_ap=5.808819773 update=40.176955091 dot_p=5.567793341 result=1.706304520 output=0.000000000 cleanup=0.132110994 solve=208.579890262 total=227.302571252
+WALL seconds=227.582
+CASE mode=mpi
+M=18000 N=18000 procs=20 threads=1 iters=20 time=19.450937 s  |w|_C=1.00000001 |w|_E=1.30274533 grid=4x5 cpus=4 converged=0
+PROFILE init=0.410221621 coeff=1.381843437 workspace=0.198845880 residual_dot=5.161308989 direction=1.655508533 operator=4.940796375 update=7.201905809 halo_mpi=0.078081032 reduce_mpi=6.156352183 result=0.542923974 cleanup=0.091390714 solve=19.450936830 total=21.492642453 mpi_finalize_root=0.083473915
+WALL seconds=21.875
+CASE mode=hybrid
+M=18000 N=18000 procs=20 threads=8 iters=20 time=12.375024 s  |w|_C=1.00000001 |w|_E=1.30274533 grid=4x5 cpus=4 converged=0
+PROFILE init=0.443694722 coeff=1.048238365 workspace=0.192099627 residual_dot=2.361268116 direction=1.618774770 operator=4.702650050 update=3.346325317 halo_mpi=0.073006971 reduce_mpi=0.184317630 result=0.129858892 cleanup=0.093059115 solve=12.375024177 total=14.059617037 mpi_finalize_root=0.079500321
+WALL seconds=14.432
+CASE mode=cuda
+M=18000 N=18000 procs=1 threads=1 iters=20 time=1.998266 s  |w|_C=1.00000001 |w|_E=1.30274533 grid=1x1 converged=0 gpu="Tesla P100-SXM2-16GB"
+PROFILE init=0.189918626 coeff=16.430619838 h2d=0.996743640 d2h=0.764710201 halo_mpi=0.000000000 reduce_mpi=0.000117481 result=3.280446818 output=0.000000000 cleanup=0.065277785 solve=1.998266498 total=24.102628645 residual_dot=0.184939968 direction=0.466329632 operator=0.573120411 sum_z=0.000275808 sum_ap=0.000278624 update=0.771237473 pack=0.000000000 unpack=0.000000000 mpi_finalize_root=0.007831225 gpu_arrays_mib=14833.19
+WALL seconds=24.426
+CASE mode=cuda
+M=18000 N=18000 procs=2 threads=1 iters=20 time=0.980869 s  |w|_C=1.00000001 |w|_E=1.30274533 grid=2x1 converged=0 gpu="Tesla P100-SXM2-16GB"
+PROFILE init=0.228053875 coeff=8.593963973 h2d=0.474269155 d2h=0.393314864 halo_mpi=0.001643214 reduce_mpi=0.001362579 result=1.650224550 output=0.000000000 cleanup=0.060872823 solve=0.980869297 total=12.505668266 residual_dot=0.091714336 direction=0.227070559 operator=0.279749185 sum_z=0.000275584 sum_ap=0.000281504 update=0.375152323 pack=0.000209280 unpack=0.000284512 mpi_finalize_root=0.008782435 gpu_arrays_mib=7417.83
+WALL seconds=12.862
+== 20261212-153513-57993/bench_18000x18000_r2.out
+CASE mode=serial
+M=18000 N=18000 procs=1 threads=1 iters=20 time=361.999050 s  |w|_C=1.00000001 |w|_E=1.30274533 converged=0
+PROFILE init=3.175723210 coeff=18.278182281 workspace=2.871662684 precond=50.638252029 dot_z=19.111189762 direction=10.730614534 operator=95.446526740 dot_ap=19.290246932 update=144.803030366 dot_p=18.970327651 result=2.375804840 output=0.000000000 cleanup=0.139827583 solve=361.999049943 total=385.968603184
+WALL seconds=385.971
+CASE mode=omp
+M=18000 N=18000 procs=1 threads=20 iters=20 time=208.424637 s  |w|_C=1.00000001 |w|_E=1.30274533 converged=0
+PROFILE init=3.163184879 coeff=13.765689462 workspace=2.868324978 precond=46.308655111 dot_z=5.803352596 direction=8.346958717 operator=93.614869371 dot_ap=5.762045527 update=40.025045125 dot_p=5.566575443 result=1.703909619 output=0.000000000 cleanup=0.131583888 solve=208.424637407 total=227.189016147
+WALL seconds=227.470
+CASE mode=mpi
+M=18000 N=18000 procs=20 threads=1 iters=20 time=19.303723 s  |w|_C=1.00000001 |w|_E=1.30274533 grid=4x5 cpus=4 converged=0
+PROFILE init=0.381686656 coeff=1.380460694 workspace=0.198627485 residual_dot=5.167586584 direction=1.660796884 operator=4.813448802 update=7.202779032 halo_mpi=0.074575087 reduce_mpi=6.022182912 result=0.543634286 cleanup=0.094469856 solve=19.303722909 total=21.334869968 mpi_finalize_root=0.086240269
+WALL seconds=21.710
+CASE mode=hybrid
+M=18000 N=18000 procs=20 threads=8 iters=20 time=12.403004 s  |w|_C=1.00000001 |w|_E=1.30274533 grid=4x5 cpus=4 converged=0
+PROFILE init=0.452230524 coeff=1.048311103 workspace=0.192669153 residual_dot=2.363929089 direction=1.619886827 operator=4.704437196 update=3.340795435 halo_mpi=0.074902209 reduce_mpi=0.211969709 result=0.117692901 cleanup=0.092446934 solve=12.403004477 total=14.095584279 mpi_finalize_root=0.082682448
+WALL seconds=14.473
+CASE mode=cuda
+M=18000 N=18000 procs=1 threads=1 iters=20 time=1.998666 s  |w|_C=1.00000001 |w|_E=1.30274533 grid=1x1 converged=0 gpu="Tesla P100-SXM2-16GB"
+PROFILE init=0.188170604 coeff=16.504171297 h2d=1.001828758 d2h=0.749502068 halo_mpi=0.000000000 reduce_mpi=0.000117704 result=3.284156516 output=0.000000000 cleanup=0.064471297 solve=1.998666182 total=24.165515030 residual_dot=0.184803137 direction=0.466488251 operator=0.572902750 sum_z=0.000275072 sum_ap=0.000280896 update=0.771826336 pack=0.000000000 unpack=0.000000000 mpi_finalize_root=0.008116929 gpu_arrays_mib=14833.19
+WALL seconds=24.490
+CASE mode=cuda
+M=18000 N=18000 procs=2 threads=1 iters=20 time=0.980947 s  |w|_C=1.00000001 |w|_E=1.30274533 grid=2x1 converged=0 gpu="Tesla P100-SXM2-16GB"
+PROFILE init=0.227185320 coeff=8.589981239 h2d=0.455705743 d2h=0.395391291 halo_mpi=0.001843516 reduce_mpi=0.001110720 result=1.651188204 output=0.000000000 cleanup=0.061083628 solve=0.980947474 total=12.502545372 residual_dot=0.091724384 direction=0.227277088 operator=0.279572927 sum_z=0.000274912 sum_ap=0.000280736 update=0.375282017 pack=0.000207456 unpack=0.000295232 mpi_finalize_root=0.008529032 gpu_arrays_mib=7417.83
+WALL seconds=12.858
+== 20261212-153513-57993/bench_18000x18000_r3.out
+CASE mode=serial
+M=18000 N=18000 procs=1 threads=1 iters=20 time=375.685378 s  |w|_C=1.00000001 |w|_E=1.30274533 converged=0
+PROFILE init=3.170887738 coeff=17.681594463 workspace=2.966736624 precond=54.880010771 dot_z=19.548176192 direction=11.886078415 operator=99.208618945 dot_ap=20.066848004 update=147.870110853 dot_p=19.119141111 result=2.371801447 output=0.000000000 cleanup=0.145762833 solve=375.685377903 total=399.055443279
+WALL seconds=399.058
+CASE mode=omp
+M=18000 N=18000 procs=1 threads=20 iters=20 time=208.393460 s  |w|_C=1.00000001 |w|_E=1.30274533 converged=0
+PROFILE init=3.189326277 coeff=13.762579909 workspace=2.922040610 precond=46.335825253 dot_z=5.690120894 direction=8.358856009 operator=93.621481480 dot_ap=5.743222360 update=40.017519709 dot_p=5.569461867 result=1.708393188 output=0.000000000 cleanup=0.135044759 solve=208.393459633 total=227.188817622
+WALL seconds=227.467
+CASE mode=mpi
+M=18000 N=18000 procs=20 threads=1 iters=20 time=19.286658 s  |w|_C=1.00000001 |w|_E=1.30274533 grid=4x5 cpus=4 converged=0
+PROFILE init=0.396842575 coeff=1.382972585 workspace=0.210124996 residual_dot=5.161014022 direction=1.678959332 operator=4.770831503 update=7.210428599 halo_mpi=0.086132571 reduce_mpi=5.979739143 result=0.541667452 cleanup=0.091199834 solve=19.286657849 total=21.330488449 mpi_finalize_root=0.083502095
+WALL seconds=21.707
+CASE mode=hybrid
+M=18000 N=18000 procs=20 threads=8 iters=20 time=13.260757 s  |w|_C=1.00000001 |w|_E=1.30274533 grid=4x5 cpus=4 converged=0
+PROFILE init=0.451002562 coeff=1.048701504 workspace=0.192894209 residual_dot=2.444706107 direction=1.648434956 operator=4.809187246 update=3.374232152 halo_mpi=0.139380803 reduce_mpi=1.060896249 result=0.125202550 cleanup=0.090975864 solve=13.260756584 total=14.946487652 mpi_finalize_root=0.080858516
+WALL seconds=15.325
+CASE mode=cuda
+M=18000 N=18000 procs=1 threads=1 iters=20 time=1.998284 s  |w|_C=1.00000001 |w|_E=1.30274533 grid=1x1 converged=0 gpu="Tesla P100-SXM2-16GB"
+PROFILE init=0.188469559 coeff=16.299020899 h2d=1.003466167 d2h=0.752522107 halo_mpi=0.000000000 reduce_mpi=0.000118349 result=3.286283014 output=0.000000000 cleanup=0.065135088 solve=1.998283755 total=23.968001226 residual_dot=0.184872065 direction=0.465922779 operator=0.572864799 sum_z=0.000275840 sum_ap=0.000279392 update=0.771946236 pack=0.000000000 unpack=0.000000000 mpi_finalize_root=0.007992920 gpu_arrays_mib=14833.19
+WALL seconds=24.290
+CASE mode=cuda
+M=18000 N=18000 procs=2 threads=1 iters=20 time=0.980665 s  |w|_C=1.00000001 |w|_E=1.30274533 grid=2x1 converged=0 gpu="Tesla P100-SXM2-16GB"
+PROFILE init=0.229669662 coeff=8.592648666 h2d=0.461462077 d2h=0.386217248 halo_mpi=0.001629926 reduce_mpi=0.001255203 result=1.652671063 output=0.000000000 cleanup=0.061100885 solve=0.980664814 total=12.499589585 residual_dot=0.091719616 direction=0.227051330 operator=0.279468638 sum_z=0.000274048 sum_ap=0.000281376 update=0.375504673 pack=0.000206304 unpack=0.000286112 mpi_finalize_root=0.008708702 gpu_arrays_mib=7417.83
+WALL seconds=12.857
