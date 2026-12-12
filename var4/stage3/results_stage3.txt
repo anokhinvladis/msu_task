@@ -1,0 +1,273 @@
+g++ (GCC) 4.8.5 20150623 (Red Hat 4.8.5-44)
+== logs/exact_80x80_p2t4.out
+M=80 N=80 procs=2 threads=4 iters=271 time=0.024780 s  |w|_C=1.00031622 |w|_E=2.95759562 err_C=3.252e-04 grid=1x2 cpus=16 converged=1
+PROFILE init=0.085372340 coeff=0.000378059 workspace=0.000028364 residual_dot=0.004704017 direction=0.002262801 operator=0.007714191 update=0.003178056 halo_mpi=0.004031900 reduce_mpi=0.009747664 result=0.000368545 cleanup=0.000185482 solve=0.024779500 total=0.111093737 mpi_finalize_root=0.008740140
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_400x600_p2t1_r1.out
+M=400 N=600 procs=2 threads=1 iters=1367 time=4.592316 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=4 converged=1
+PROFILE init=0.068485202 coeff=0.007128520 workspace=0.001022410 residual_dot=1.269842101 direction=0.286868008 operator=2.366214070 update=0.610542314 halo_mpi=0.039083097 reduce_mpi=0.049916731 result=0.000982186 cleanup=0.000344597 solve=4.592315735 total=4.669707950 mpi_finalize_root=0.007887013
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_400x600_p2t1_r2.out
+M=400 N=600 procs=2 threads=1 iters=1367 time=4.611299 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=4 converged=1
+PROFILE init=0.089338006 coeff=0.012571834 workspace=0.001221476 residual_dot=1.277411938 direction=0.287095999 operator=2.382906739 update=0.607328815 halo_mpi=0.035960963 reduce_mpi=0.084120445 result=0.000979669 cleanup=0.000358153 solve=4.611298515 total=4.714602053 mpi_finalize_root=0.008862972
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_400x600_p2t1_r3.out
+M=400 N=600 procs=2 threads=1 iters=1367 time=4.594060 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=4 converged=1
+PROFILE init=0.068180472 coeff=0.007103680 workspace=0.001034241 residual_dot=1.273432346 direction=0.283200253 operator=2.372290384 update=0.605671935 halo_mpi=0.036772957 reduce_mpi=0.062761007 result=0.000974108 cleanup=0.000343850 solve=4.594060155 total=4.671102315 mpi_finalize_root=0.008744139
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_400x600_p2t2_r1.out
+M=400 N=600 procs=2 threads=2 iters=1367 time=2.345611 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=8 converged=1
+PROFILE init=0.068699393 coeff=0.003841175 workspace=0.001034124 residual_dot=0.640596058 direction=0.143228585 operator=1.194857951 update=0.300681476 halo_mpi=0.048810428 reduce_mpi=0.043148402 result=0.000812434 cleanup=0.000322709 solve=2.345611084 total=2.418873563 mpi_finalize_root=0.008214049
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_400x600_p2t2_r2.out
+M=400 N=600 procs=2 threads=2 iters=1367 time=2.330324 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=8 converged=1
+PROFILE init=0.069153698 coeff=0.003853334 workspace=0.001050089 residual_dot=0.636844205 direction=0.142592242 operator=1.185984349 update=0.298994776 halo_mpi=0.048937283 reduce_mpi=0.027150352 result=0.000805188 cleanup=0.000344340 solve=2.330323897 total=2.404115694 mpi_finalize_root=0.007691761
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_400x600_p2t2_r3.out
+M=400 N=600 procs=2 threads=2 iters=1367 time=2.381791 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=8 converged=1
+PROFILE init=0.083917789 coeff=0.012727603 workspace=0.001041407 residual_dot=0.651122270 direction=0.145232346 operator=1.211917361 update=0.305443667 halo_mpi=0.050259145 reduce_mpi=0.074609881 result=0.000820743 cleanup=0.000356605 solve=2.381791143 total=2.480063980 mpi_finalize_root=0.007752709
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_400x600_p2t4_r1.out
+M=400 N=600 procs=2 threads=4 iters=1367 time=1.237454 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=16 converged=1
+PROFILE init=0.069799585 coeff=0.002645608 workspace=0.001045203 residual_dot=0.325351760 direction=0.076018659 operator=0.601285350 update=0.154926226 halo_mpi=0.058032529 reduce_mpi=0.029253520 result=0.000728175 cleanup=0.000331504 solve=1.237454070 total=1.311417418 mpi_finalize_root=0.007576901
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_400x600_p2t4_r2.out
+M=400 N=600 procs=2 threads=4 iters=1367 time=1.339381 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=16 converged=1
+PROFILE init=0.069257762 coeff=0.003986537 workspace=0.001185648 residual_dot=0.356939675 direction=0.080368469 operator=0.658693975 update=0.164841589 halo_mpi=0.059060916 reduce_mpi=0.128726752 result=0.000731947 cleanup=0.000352362 solve=1.339380661 total=1.414110191 mpi_finalize_root=0.007932071
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_400x600_p2t4_r3.out
+M=400 N=600 procs=2 threads=4 iters=1367 time=1.314364 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=16 converged=1
+PROFILE init=0.070164893 coeff=0.002641650 workspace=0.001069030 residual_dot=0.345110284 direction=0.081229949 operator=0.644697240 update=0.166510604 halo_mpi=0.057918133 reduce_mpi=0.103883801 result=0.000733061 cleanup=0.000353418 solve=1.314363979 total=1.388732763 mpi_finalize_root=0.008569691
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_400x600_p2t8_r1.out
+M=400 N=600 procs=2 threads=8 iters=1367 time=0.891872 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=32 converged=1
+PROFILE init=0.100481397 coeff=0.002947954 workspace=0.001245571 residual_dot=0.189113971 direction=0.057111526 operator=0.344865998 update=0.180846207 halo_mpi=0.066546585 reduce_mpi=0.085526358 result=0.000709856 cleanup=0.000273511 solve=0.891871633 total=0.997044992 mpi_finalize_root=0.007210413
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_400x600_p2t8_r2.out
+M=400 N=600 procs=2 threads=8 iters=1367 time=0.859566 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=32 converged=1
+PROFILE init=0.091944862 coeff=0.002953464 workspace=0.001161432 residual_dot=0.197488045 direction=0.052169852 operator=0.339492381 update=0.170068597 halo_mpi=0.061298816 reduce_mpi=0.052384863 result=0.000728324 cleanup=0.000266822 solve=0.859566100 total=0.956141163 mpi_finalize_root=0.008126501
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_400x600_p2t8_r3.out
+M=400 N=600 procs=2 threads=8 iters=1367 time=0.819596 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=32 converged=1
+PROFILE init=0.087366860 coeff=0.017160308 workspace=0.001049073 residual_dot=0.188737718 direction=0.045060335 operator=0.346385598 update=0.160813907 halo_mpi=0.058002396 reduce_mpi=0.081770856 result=0.000719538 cleanup=0.000266731 solve=0.819596017 total=0.925185731 mpi_finalize_root=0.009731039
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_800x1200_p4t1_r1.out
+M=800 N=1200 procs=4 threads=1 iters=2598 time=17.960377 s  |w|_C=0.99999999 |w|_E=2.69472813 grid=2x2 cpus=4 converged=1
+PROFILE init=0.079906024 coeff=0.014692983 workspace=0.002147600 residual_dot=4.906691628 direction=1.123896861 operator=9.161598658 update=2.532999290 halo_mpi=0.161870226 reduce_mpi=0.564395199 result=0.001964115 cleanup=0.000624448 solve=17.960376740 total=18.057714213 mpi_finalize_root=0.010482997
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_800x1200_p4t1_r2.out
+M=800 N=1200 procs=4 threads=1 iters=2598 time=34.316094 s  |w|_C=0.99999999 |w|_E=2.69472813 grid=2x2 cpus=4 converged=1
+PROFILE init=0.094527595 coeff=0.021126900 workspace=0.002475325 residual_dot=9.242677065 direction=2.110032495 operator=17.913279111 update=4.841114284 halo_mpi=1.128562134 reduce_mpi=15.945562411 result=0.003477680 cleanup=0.000709094 solve=34.316093788 total=34.434858732 mpi_finalize_root=0.012937963
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_800x1200_p4t1_r3.out
+M=800 N=1200 procs=4 threads=1 iters=2598 time=17.598336 s  |w|_C=0.99999999 |w|_E=2.69472813 grid=2x2 cpus=4 converged=1
+PROFILE init=0.087914633 coeff=0.014713971 workspace=0.002185721 residual_dot=4.827193907 direction=1.105929464 operator=9.018802149 update=2.454624509 halo_mpi=0.137780244 reduce_mpi=0.251224497 result=0.001977805 cleanup=0.000671986 solve=17.598335775 total=17.703723529 mpi_finalize_root=0.010929925
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_800x1200_p4t2_r1.out
+M=800 N=1200 procs=4 threads=2 iters=2598 time=9.117951 s  |w|_C=0.99999999 |w|_E=2.69472813 grid=2x2 cpus=8 converged=1
+PROFILE init=0.079561569 coeff=0.014717747 workspace=0.002154175 residual_dot=2.461823108 direction=0.549991440 operator=4.596518558 update=1.203153109 halo_mpi=0.160433006 reduce_mpi=0.366589429 result=0.001631638 cleanup=0.000638079 solve=9.117951283 total=9.214716405 mpi_finalize_root=0.011423755
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_800x1200_p4t2_r2.out
+M=800 N=1200 procs=4 threads=2 iters=2598 time=15.264772 s  |w|_C=0.99999999 |w|_E=2.69472813 grid=2x2 cpus=8 converged=1
+PROFILE init=0.094093421 coeff=0.011732293 workspace=0.002468199 residual_dot=4.178338533 direction=0.907799780 operator=7.951499999 update=2.033453161 halo_mpi=0.489165237 reduce_mpi=6.185597179 result=0.001608860 cleanup=0.000655251 solve=15.264772303 total=15.372847399 mpi_finalize_root=0.011847176
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_800x1200_p4t2_r3.out
+M=800 N=1200 procs=4 threads=2 iters=2598 time=9.372426 s  |w|_C=0.99999999 |w|_E=2.69472813 grid=2x2 cpus=8 converged=1
+PROFILE init=0.078523394 coeff=0.011036549 workspace=0.002269130 residual_dot=2.529376309 direction=0.555163834 operator=4.729739660 update=1.210517567 halo_mpi=0.160025548 reduce_mpi=0.566303233 result=0.002359552 cleanup=0.000713630 solve=9.372425625 total=9.464878147 mpi_finalize_root=0.012354022
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_800x1200_p4t4_r1.out
+M=800 N=1200 procs=4 threads=4 iters=2598 time=5.098219 s  |w|_C=0.99999999 |w|_E=2.69472813 grid=2x2 cpus=16 converged=1
+PROFILE init=0.078976991 coeff=0.010009656 workspace=0.002084078 residual_dot=1.284038680 direction=0.315690435 operator=2.398995904 update=0.673670927 halo_mpi=0.199622393 reduce_mpi=0.577578709 result=0.001499107 cleanup=0.000473596 solve=5.098218922 total=5.189117203 mpi_finalize_root=0.011176817
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_800x1200_p4t4_r2.out
+M=800 N=1200 procs=4 threads=4 iters=2598 time=4.674958 s  |w|_C=0.99999999 |w|_E=2.69472813 grid=2x2 cpus=16 converged=1
+PROFILE init=0.078492688 coeff=0.006780790 workspace=0.002084991 residual_dot=1.242576616 direction=0.276194537 operator=2.315607335 update=0.582698926 halo_mpi=0.133500390 reduce_mpi=0.230125621 result=0.001437292 cleanup=0.000438334 solve=4.674958007 total=4.761837244 mpi_finalize_root=0.011893356
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_800x1200_p4t4_r3.out
+M=800 N=1200 procs=4 threads=4 iters=2598 time=7.045444 s  |w|_C=0.99999999 |w|_E=2.69472813 grid=2x2 cpus=16 converged=1
+PROFILE init=0.093615968 coeff=0.009040331 workspace=0.002429279 residual_dot=1.809440881 direction=0.379017556 operator=3.423992772 update=0.808111271 halo_mpi=0.242829494 reduce_mpi=2.402580010 result=0.001439326 cleanup=0.000459595 solve=7.045444017 total=7.149933452 mpi_finalize_root=0.010848388
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_800x1200_p4t8_r1.out
+M=800 N=1200 procs=4 threads=8 iters=2598 time=4.448058 s  |w|_C=0.99999999 |w|_E=2.69472813 grid=2x2 cpus=16 converged=1
+PROFILE init=0.095528457 coeff=0.003841227 workspace=0.002400352 residual_dot=1.169852406 direction=0.266735066 operator=2.212630561 update=0.591552669 halo_mpi=0.265118476 reduce_mpi=1.936128113 result=0.001883114 cleanup=0.000498150 solve=4.448057627 total=4.549232665 mpi_finalize_root=0.009849504
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+<2*polus-c4-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_800x1200_p4t8_r2.out
+M=800 N=1200 procs=4 threads=8 iters=2598 time=4.273382 s  |w|_C=0.99999999 |w|_E=2.69472813 grid=2x2 cpus=16 converged=1
+PROFILE init=0.096260326 coeff=0.003725147 workspace=0.003558857 residual_dot=1.073249800 direction=0.241888199 operator=2.028030824 update=0.521832703 halo_mpi=0.229856743 reduce_mpi=1.740746187 result=0.001929697 cleanup=0.000529999 solve=4.273382273 total=4.375649255 mpi_finalize_root=0.009434732
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+<2*polus-c4-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_800x1200_p4t8_r3.out
+M=800 N=1200 procs=4 threads=8 iters=2598 time=4.532685 s  |w|_C=0.99999999 |w|_E=2.69472813 grid=2x2 cpus=16 converged=1
+PROFILE init=0.099616978 coeff=0.003785685 workspace=0.002788568 residual_dot=1.190322010 direction=0.266660502 operator=2.227974553 update=0.580052471 halo_mpi=0.251943011 reduce_mpi=2.020969378 result=0.001895171 cleanup=0.000516132 solve=4.532684892 total=4.638764435 mpi_finalize_root=0.010032192
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+<2*polus-c4-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_80x80_p1t4_r1.out
+M=80 N=80 procs=1 threads=4 iters=269 time=0.018055 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=1x1 cpus=16 converged=1
+PROFILE init=0.062654732 coeff=0.000349188 workspace=0.000039063 residual_dot=0.004483327 direction=0.001937622 operator=0.007464254 update=0.002786770 halo_mpi=0.000000000 reduce_mpi=0.000585042 result=0.000056434 cleanup=0.000128884 solve=0.018054843 total=0.081248004 mpi_finalize_root=0.007172475
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_80x80_p1t4_r2.out
+M=80 N=80 procs=1 threads=4 iters=269 time=0.018224 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=1x1 cpus=16 converged=1
+PROFILE init=0.065283367 coeff=0.000356553 workspace=0.000039760 residual_dot=0.004503621 direction=0.002034746 operator=0.007460913 update=0.002851862 halo_mpi=0.000000000 reduce_mpi=0.000581579 result=0.000086969 cleanup=0.000155266 solve=0.018223813 total=0.084110327 mpi_finalize_root=0.007344002
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_80x80_p1t4_r3.out
+M=80 N=80 procs=1 threads=4 iters=269 time=0.018013 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=1x1 cpus=16 converged=1
+PROFILE init=0.062795905 coeff=0.000343241 workspace=0.000039797 residual_dot=0.004495168 direction=0.001908777 operator=0.007440442 update=0.002801919 halo_mpi=0.000000000 reduce_mpi=0.000579530 result=0.000058373 cleanup=0.000128319 solve=0.018013241 total=0.081342980 mpi_finalize_root=0.007224370
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_80x80_p2t4_r1.out
+M=80 N=80 procs=2 threads=4 iters=269 time=0.016879 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=1x2 cpus=16 converged=1
+PROFILE init=0.068584338 coeff=0.000280514 workspace=0.000022059 residual_dot=0.002990982 direction=0.001638900 operator=0.004552316 update=0.002113713 halo_mpi=0.003100319 reduce_mpi=0.003192080 result=0.000053035 cleanup=0.000151975 solve=0.016879015 total=0.085865114 mpi_finalize_root=0.007588057
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_80x80_p2t4_r2.out
+M=80 N=80 procs=2 threads=4 iters=269 time=0.016075 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=1x2 cpus=16 converged=1
+PROFILE init=0.080776781 coeff=0.000319201 workspace=0.000023572 residual_dot=0.002671840 direction=0.001490945 operator=0.004393578 update=0.001856886 halo_mpi=0.003145961 reduce_mpi=0.002314935 result=0.000048548 cleanup=0.000151783 solve=0.016075002 total=0.097312095 mpi_finalize_root=0.007951509
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/hybrid_80x80_p2t4_r3.out
+M=80 N=80 procs=2 threads=4 iters=269 time=0.016445 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=1x2 cpus=16 converged=1
+PROFILE init=0.068759076 coeff=0.000271615 workspace=0.000022592 residual_dot=0.002891270 direction=0.001615984 operator=0.004435480 update=0.002114723 halo_mpi=0.003124153 reduce_mpi=0.001977367 result=0.000051405 cleanup=0.000155980 solve=0.016445132 total=0.086094160 mpi_finalize_root=0.008091344
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_400x600_t16_r1.out
+M=400 N=600 procs=1 threads=16 iters=1367 time=1.327755 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_400x600_t16_r2.out
+M=400 N=600 procs=1 threads=16 iters=1367 time=1.529107 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_400x600_t16_r3.out
+M=400 N=600 procs=1 threads=16 iters=1367 time=1.514469 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_400x600_t2_r1.out
+M=400 N=600 procs=1 threads=2 iters=1367 time=5.963310 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_400x600_t2_r2.out
+M=400 N=600 procs=1 threads=2 iters=1367 time=6.164874 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_400x600_t2_r3.out
+M=400 N=600 procs=1 threads=2 iters=1367 time=6.033449 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_400x600_t4_r1.out
+M=400 N=600 procs=1 threads=4 iters=1367 time=3.015344 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_400x600_t4_r2.out
+M=400 N=600 procs=1 threads=4 iters=1367 time=3.007623 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_400x600_t4_r3.out
+M=400 N=600 procs=1 threads=4 iters=1367 time=3.056672 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_400x600_t8_r1.out
+M=400 N=600 procs=1 threads=8 iters=1367 time=1.743239 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_400x600_t8_r2.out
+M=400 N=600 procs=1 threads=8 iters=1367 time=1.815723 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_400x600_t8_r3.out
+M=400 N=600 procs=1 threads=8 iters=1367 time=1.635542 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_800x1200_t16_r1.out
+M=800 N=1200 procs=1 threads=16 iters=2598 time=7.447054 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_800x1200_t16_r2.out
+M=800 N=1200 procs=1 threads=16 iters=2598 time=7.067577 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_800x1200_t16_r3.out
+M=800 N=1200 procs=1 threads=16 iters=2598 time=10.214377 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_800x1200_t32_r1.out
+M=800 N=1200 procs=1 threads=32 iters=2598 time=5.779685 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_800x1200_t32_r2.out
+M=800 N=1200 procs=1 threads=32 iters=2598 time=5.754364 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_800x1200_t32_r3.out
+M=800 N=1200 procs=1 threads=32 iters=2598 time=7.657022 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_800x1200_t4_r1.out
+M=800 N=1200 procs=1 threads=4 iters=2598 time=24.269510 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_800x1200_t4_r2.out
+M=800 N=1200 procs=1 threads=4 iters=2598 time=22.992177 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_800x1200_t4_r3.out
+M=800 N=1200 procs=1 threads=4 iters=2598 time=39.177022 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_800x1200_t8_r1.out
+M=800 N=1200 procs=1 threads=8 iters=2598 time=11.799484 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_800x1200_t8_r2.out
+M=800 N=1200 procs=1 threads=8 iters=2598 time=11.529974 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_800x1200_t8_r3.out
+M=800 N=1200 procs=1 threads=8 iters=2598 time=20.464332 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_80x80_t16_r1.out
+M=80 N=80 procs=1 threads=16 iters=269 time=0.037600 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_80x80_t16_r2.out
+M=80 N=80 procs=1 threads=16 iters=269 time=0.039726 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_80x80_t16_r3.out
+M=80 N=80 procs=1 threads=16 iters=269 time=0.037454 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_80x80_t1_r1.out
+M=80 N=80 procs=1 threads=1 iters=269 time=0.062958 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_80x80_t1_r2.out
+M=80 N=80 procs=1 threads=1 iters=269 time=0.102712 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_80x80_t1_r3.out
+M=80 N=80 procs=1 threads=1 iters=269 time=0.062936 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_80x80_t4_r1.out
+M=80 N=80 procs=1 threads=4 iters=269 time=0.021518 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_80x80_t4_r2.out
+M=80 N=80 procs=1 threads=4 iters=269 time=0.034843 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/omp_80x80_t4_r3.out
+M=80 N=80 procs=1 threads=4 iters=269 time=0.021457 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_400x600_r1.out
+M=400 N=600 procs=1 threads=1 iters=1367 time=12.030440 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_400x600_r2.out
+M=400 N=600 procs=1 threads=1 iters=1367 time=18.376761 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_400x600_r3.out
+M=400 N=600 procs=1 threads=1 iters=1367 time=11.934420 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_800x1200_r1.out
+M=800 N=1200 procs=1 threads=1 iters=2598 time=93.489333 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_800x1200_r2.out
+M=800 N=1200 procs=1 threads=1 iters=2598 time=143.774191 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_800x1200_r3.out
+M=800 N=1200 procs=1 threads=1 iters=2598 time=96.561692 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_80x80_r1.out
+M=80 N=80 procs=1 threads=1 iters=269 time=0.059693 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_80x80_r2.out
+M=80 N=80 procs=1 threads=1 iters=269 time=0.094696 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_80x80_r3.out
+M=80 N=80 procs=1 threads=1 iters=269 time=0.059659 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/test_omp_t4.out
+M=400 N=600 procs=1 threads=4 iters=1367 time=3.005615 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/test_p2t1_default.out
+M=400 N=600 procs=2 threads=1 iters=1367 time=4.580206 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=4 converged=1
+PROFILE init=0.068424957 coeff=0.007129502 workspace=0.001015849 residual_dot=1.266876806 direction=0.285889424 operator=2.363265878 update=0.605574172 halo_mpi=0.038222052 reduce_mpi=0.048238404 result=0.000975426 cleanup=0.000344964 solve=4.580206437 total=4.657451008 mpi_finalize_root=0.008764837
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/test_p2t4_default.out
+M=400 N=600 procs=2 threads=4 iters=1367 time=1.228874 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=16 converged=1
+PROFILE init=0.069428291 coeff=0.002639737 workspace=0.001045447 residual_dot=0.323471909 direction=0.075631553 operator=0.600144539 update=0.153099844 halo_mpi=0.057870543 reduce_mpi=0.025962373 result=0.000723319 cleanup=0.000337392 solve=1.228873586 total=1.302475816 mpi_finalize_root=0.008269200
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/test_p2t4_none.out
+M=400 N=600 procs=2 threads=4 iters=1367 time=1.409007 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=16 converged=1
+PROFILE init=0.069981754 coeff=0.002643913 workspace=0.001049964 residual_dot=0.369028956 direction=0.086339140 operator=0.694114653 update=0.181684271 halo_mpi=0.062806433 reduce_mpi=0.192950243 result=0.000734294 cleanup=0.000346631 solve=1.409006801 total=1.483156448 mpi_finalize_root=0.008160600
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/test_p2t4_pe.out
+M=400 N=600 procs=2 threads=4 iters=1367 time=1.393415 s  |w|_C=0.99999958 |w|_E=2.69106601 grid=1x2 cpus=16 converged=1
+PROFILE init=0.083658079 coeff=0.011260893 workspace=0.001044154 residual_dot=0.356588848 direction=0.082301129 operator=0.669810442 update=0.171316931 halo_mpi=0.059509454 reduce_mpi=0.145116590 result=0.000722174 cleanup=0.000337224 solve=1.393415036 total=1.489759298 mpi_finalize_root=0.008430131
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
