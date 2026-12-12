@@ -1,0 +1,130 @@
+g++ (GCC) 4.8.5 20150623 (Red Hat 4.8.5-44)
+== logs/mpi_400x600_p16_r1.out
+M=400 N=600 procs=16 threads=1 iters=1367 time=0.963515 s  |w|_C=0.99999958 |w|_E=2.69106597 grid=4x4
+<16*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_400x600_p16_r2.out
+M=400 N=600 procs=16 threads=1 iters=1367 time=0.963758 s  |w|_C=0.99999958 |w|_E=2.69106597 grid=4x4
+<16*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_400x600_p16_r3.out
+M=400 N=600 procs=16 threads=1 iters=1367 time=0.962275 s  |w|_C=0.99999958 |w|_E=2.69106597 grid=4x4
+<16*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_400x600_p2_r1.out
+M=400 N=600 procs=2 threads=1 iters=1367 time=7.476533 s  |w|_C=0.99999958 |w|_E=2.69106597 grid=1x2
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_400x600_p2_r2.out
+M=400 N=600 procs=2 threads=1 iters=1367 time=7.488103 s  |w|_C=0.99999958 |w|_E=2.69106597 grid=1x2
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_400x600_p2_r3.out
+M=400 N=600 procs=2 threads=1 iters=1367 time=7.547003 s  |w|_C=0.99999958 |w|_E=2.69106597 grid=1x2
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_400x600_p4_r1.out
+M=400 N=600 procs=4 threads=1 iters=1367 time=5.300454 s  |w|_C=0.99999958 |w|_E=2.69106597 grid=2x2
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_400x600_p4_r2.out
+M=400 N=600 procs=4 threads=1 iters=1367 time=5.354179 s  |w|_C=0.99999958 |w|_E=2.69106597 grid=2x2
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_400x600_p4_r3.out
+M=400 N=600 procs=4 threads=1 iters=1367 time=5.300014 s  |w|_C=0.99999958 |w|_E=2.69106597 grid=2x2
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_400x600_p8_r1.out
+M=400 N=600 procs=8 threads=1 iters=1367 time=1.887759 s  |w|_C=0.99999958 |w|_E=2.69106597 grid=2x4
+<8*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_400x600_p8_r2.out
+M=400 N=600 procs=8 threads=1 iters=1367 time=1.891046 s  |w|_C=0.99999958 |w|_E=2.69106597 grid=2x4
+<8*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_400x600_p8_r3.out
+M=400 N=600 procs=8 threads=1 iters=1367 time=1.885537 s  |w|_C=0.99999958 |w|_E=2.69106597 grid=2x4
+<8*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_800x1200_p16_r1.out
+M=800 N=1200 procs=16 threads=1 iters=2598 time=7.198272 s  |w|_C=0.99999999 |w|_E=2.69472833 grid=4x4
+<16*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_800x1200_p16_r2.out
+M=800 N=1200 procs=16 threads=1 iters=2598 time=7.306390 s  |w|_C=0.99999999 |w|_E=2.69472833 grid=4x4
+<16*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_800x1200_p16_r3.out
+M=800 N=1200 procs=16 threads=1 iters=2598 time=7.266523 s  |w|_C=0.99999999 |w|_E=2.69472833 grid=4x4
+<16*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_800x1200_p32_r1.out
+M=800 N=1200 procs=32 threads=1 iters=2598 time=3.649698 s  |w|_C=0.99999999 |w|_E=2.69472833 grid=4x8
+<16*polus-c2-ib.bmc.hpc.cs.msu.ru>
+<16*polus-c4-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_800x1200_p32_r2.out
+M=800 N=1200 procs=32 threads=1 iters=2598 time=3.633793 s  |w|_C=0.99999999 |w|_E=2.69472833 grid=4x8
+<16*polus-c2-ib.bmc.hpc.cs.msu.ru>
+<16*polus-c4-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_800x1200_p32_r3.out
+M=800 N=1200 procs=32 threads=1 iters=2598 time=3.722860 s  |w|_C=0.99999999 |w|_E=2.69472833 grid=4x8
+<16*polus-c3-ib.bmc.hpc.cs.msu.ru>
+<16*polus-c4-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_800x1200_p4_r1.out
+M=800 N=1200 procs=4 threads=1 iters=2598 time=28.747769 s  |w|_C=0.99999999 |w|_E=2.69472833 grid=2x2
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_800x1200_p4_r2.out
+M=800 N=1200 procs=4 threads=1 iters=2598 time=28.725155 s  |w|_C=0.99999999 |w|_E=2.69472833 grid=2x2
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_800x1200_p4_r3.out
+M=800 N=1200 procs=4 threads=1 iters=2598 time=28.708785 s  |w|_C=0.99999999 |w|_E=2.69472833 grid=2x2
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_800x1200_p8_r1.out
+M=800 N=1200 procs=8 threads=1 iters=2598 time=21.160893 s  |w|_C=0.99999999 |w|_E=2.69472833 grid=2x4
+<8*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_800x1200_p8_r2.out
+M=800 N=1200 procs=8 threads=1 iters=2598 time=21.078241 s  |w|_C=0.99999999 |w|_E=2.69472833 grid=2x4
+<8*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_800x1200_p8_r3.out
+M=800 N=1200 procs=8 threads=1 iters=2598 time=21.095519 s  |w|_C=0.99999999 |w|_E=2.69472833 grid=2x4
+<8*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_80x80_p1_r1.out
+M=80 N=80 procs=1 threads=1 iters=269 time=0.076717 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=1x1
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_80x80_p1_r2.out
+M=80 N=80 procs=1 threads=1 iters=269 time=0.076721 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=1x1
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_80x80_p1_r3.out
+M=80 N=80 procs=1 threads=1 iters=269 time=0.076976 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=1x1
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_80x80_p2_r1.out
+M=80 N=80 procs=2 threads=1 iters=269 time=0.041813 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=1x2
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_80x80_p2_r2.out
+M=80 N=80 procs=2 threads=1 iters=269 time=0.041802 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=1x2
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_80x80_p2_r3.out
+M=80 N=80 procs=2 threads=1 iters=269 time=0.041810 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=1x2
+<2*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_80x80_p4_r1.out
+M=80 N=80 procs=4 threads=1 iters=269 time=0.023579 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=2x2
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_80x80_p4_r2.out
+M=80 N=80 procs=4 threads=1 iters=269 time=0.023423 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=2x2
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/mpi_80x80_p4_r3.out
+M=80 N=80 procs=4 threads=1 iters=269 time=0.023293 s  |w|_C=0.99992826 |w|_E=2.65456240 grid=2x2
+<4*polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_400x600_r1.out
+M=400 N=600 procs=1 threads=1 iters=1367 time=11.819555 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_400x600_r2.out
+M=400 N=600 procs=1 threads=1 iters=1367 time=12.120837 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_400x600_r3.out
+M=400 N=600 procs=1 threads=1 iters=1367 time=11.849671 s  |w|_C=0.99999958 |w|_E=2.69106597
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_800x1200_r1.out
+M=800 N=1200 procs=1 threads=1 iters=2598 time=93.526270 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_800x1200_r2.out
+M=800 N=1200 procs=1 threads=1 iters=2598 time=93.598325 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_800x1200_r3.out
+M=800 N=1200 procs=1 threads=1 iters=2598 time=93.706590 s  |w|_C=0.99999999 |w|_E=2.69472833
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_80x80_r1.out
+M=80 N=80 procs=1 threads=1 iters=269 time=0.059521 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_80x80_r2.out
+M=80 N=80 procs=1 threads=1 iters=269 time=0.059918 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
+== logs/serial_80x80_r3.out
+M=80 N=80 procs=1 threads=1 iters=269 time=0.059536 s  |w|_C=0.99992826 |w|_E=2.65456240
+<polus-c3-ib.bmc.hpc.cs.msu.ru>
